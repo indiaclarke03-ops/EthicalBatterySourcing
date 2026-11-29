@@ -24,6 +24,7 @@ Each item re-verifies the matching row in `electrum-seed.md` and states whether 
 | EC-3 | Graphite items under **Ann. No. 39/2023 (1C108)** still need a dual-use export licence. The suspension doesn't cover them | 0523.tw compliance summary (as of 23 Aug 2026), citing MOFCOM | T3 | Low. T3 only; needs a MOFCOM primary (rubric fix, B-08) |
 | EC-5 | **Status re-checked 2026-10-05:** no extension or early lifting of Ann. No. 70 announced; compliance trackers (Aug–Oct 2026) still show the suspension ending 10 Nov 2026. Separately, MOFCOM Ann. No. 26 of 2026 (24 Jun, in force 1 Jul) created a reporting mechanism for suspected breaches of strategic-mineral export controls, incl. transhipment through third countries | Zhengdao AI regulation map; ciprocess (Aug 2026); Exploverse (Ann. 26/2026) | T3 | Medium for "no extension announced" (several trackers agree); Low for Ann. 26 detail (T3 only) |
 | EC-4 | Ann. No. 72 (9 Nov 2025) suspends the US-specific tightening for gallium, germanium, antimony, superhard materials and graphite (Art. 2 of Ann. 46/2024) **until 27 Nov 2026**. The ban on dual-use exports to **US military end users stays** | Pillsbury; Clark Hill | T2 | High |
+| EC-7 | **Status re-checked 2026-11-29:** MOFCOM Ann. No. 59 of 2026 (dated 23 Nov, published 24 Nov) extends the suspension of Art. 2 of Ann. No. 46/2024 by two months, **from 28 Nov 2026 to 27 Jan 2027**. It replaces the 27 Nov 2026 end date set by Ann. 72/2025. Art. 1 (ban on dual-use exports to US military end users) stays in force. Ga/Ge/Sb and graphite licensing for all destinations (Ann. 23/2023, 33/2024, 39/2023) is unaffected. Next cliff: 27 Jan 2027 unless MOFCOM extends again | MOFCOM Ann. No. 59/2026 (mofcom.gov.cn/zwgk/zcfb/art/2026/art_69b3633579184af38198463be8116ebf.html); Global Times, 24 Nov 2026 (quotes MOFCOM); Reuters, 24 Nov 2026 (headline and first lines only; page not retrievable) | T1 (MOFCOM, state media) / T2 (Reuters) | High (MOFCOM primary plus two independent reports agree) |
 
 **Relevance to ethics.** The export controls are a supply-security issue, not a harm. But they decide whether non-Chinese chains can get process know-how (CATL licensing to Ford; Nano One). That matters to the "does a non-Chinese chain change the risk picture?" question in B-09 and B-10. Gallium (carbon-O₂ stack, trace amounts) falls under EC-4.
 
@@ -97,7 +98,7 @@ Copper is in every chemistry (current collectors, busbars, wiring) and cannot be
 | Item | Re-check on or after | Why |
 |---|---|---|
 | Ann. No. 58 / No. 70 | **11 Nov 2026** | Suspension expires 10 Nov 2026 |
-| Ann. No. 72 (Ga/Ge/Sb, US-specific) | **28 Nov 2026** | Suspension expires 27 Nov 2026 |
+| Ann. No. 72 (Ga/Ge/Sb, US-specific) | ~~28 Nov 2026~~ **Done 2026-11-29** (EC-7). Extended by Ann. No. 59/2026 to 27 Jan 2027; **re-check on or after 28 Jan 2027** | Suspension now expires 27 Jan 2027 |
 | Omnibus IV (EU DD threshold) | Monthly | Formal adoption pending (`regulation.md`) |
 | Sulphur/acid | Before demo | Q4 disruption risk |
 | UFLPA / 1260H | Before demo | Lists change without notice |
